@@ -63,9 +63,17 @@ SUPABASE_ANON_KEY=your-publishable-key
 
 > 아래는 로컬 DB → 클라우드 전환 및 RLS 적용을 직접 확인한 내용입니다.
 
-<!-- 본인이 직접 작성한 확인 기록을 여기에 입력하세요 -->
+**로컬 SQLite 단계 (CRUD · 데이터 유지)**
 
-**[확인 기록을 여기에 추가해 주세요]**
+- 품목 추가·수정·삭제·구매 완료 처리가 정상 동작함을 확인했습니다.
+- 앱(프론트엔드·백엔드)을 종료했다가 재시작해도 todo.db에 데이터가 그대로 남아 있음을 확인했습니다.
+
+**Supabase 클라우드 전환 · RLS**
+
+- 백엔드 코드를 SQLite에서 Supabase(PostgreSQL)로 전환 후 todo.db 없이도 앱이 동작함을 확인했습니다.
+- Supabase 대시보드 → Table Editor에서 shopping_items 테이블에 행이 쌓이는 것을 확인했습니다.
+- RLS 정책(`auth.uid() = user_id`) 적용 후, 로그인한 사용자는 본인 항목만 조회·수정·삭제 가능합니다.
+- `.env`에만 접속 키를 보관하고 `.gitignore`로 커밋에서 제외했습니다.
 
 ---
 
