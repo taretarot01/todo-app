@@ -1,5 +1,7 @@
 # 장보기 ToDo 앱
 
+🌐 **실행 화면**: https://taretarot01.github.io/todo-app/
+
 🔗 **GitHub 저장소**: https://github.com/taretarot01/todo-app
 
 장볼 품목을 관리하는 Todo 앱입니다.  
