@@ -1,5 +1,7 @@
 # 장보기 ToDo 앱
 
+🔗 **GitHub 저장소**: https://github.com/taretarot01/todo-app
+
 장볼 품목을 관리하는 Todo 앱입니다.  
 로컬 SQLite로 시작해 Supabase(클라우드 PostgreSQL)로 전환하고, RLS로 사용자별 데이터를 격리합니다.
 
