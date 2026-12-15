@@ -26,8 +26,14 @@
 
 <!-- 아래 경로의 이미지를 screenshots/ 폴더에 넣어 주세요 -->
 
-### 앱 화면
-![앱 화면](screenshots/20261216_011418.png)
+### 로그인 화면 (Supabase Auth)
+![로그인](screenshots/login-screen.jpg)
+
+### 메인 화면
+![메인 화면](screenshots/main-screen.jpg)
+
+### 품목 추가 모달
+![품목 추가](screenshots/add-modal.jpg)
 
 ## 로컬 실행 방법
 
